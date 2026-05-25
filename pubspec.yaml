@@ -1,0 +1,48 @@
+name: lonlon
+description: "Application mobile"
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.0.4
+  geolocator: ^14.0.0
+  cupertino_icons: ^1.0.8
+  firebase_messaging: ^15.2.5  # ✅ mise à jour ici
+  flutter_local_notifications: ^19.1.0
+  firebase_core: ^3.13.0
+  cloud_firestore: ^5.6.6
+  firebase_auth: ^5.5.3
+  firebase_database: ^11.3.5
+  firebase_storage: ^12.4.5
+  path: ^1.8.0
+  url_launcher: ^6.2.4
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+
+  assets:
+    - assets/images/logo.JPG
+
+  # Uncomment and update the path if you have assets to include
+  # assets:
+  #   - images/a_dot_burr.jpeg
+  #   - images/a_dot_ham.jpeg
+
+  # Uncomment and add custom fonts if needed
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic

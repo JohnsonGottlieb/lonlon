@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "375927674472",
+    "project_id": "lonlon-2f38a",
+    "storage_bucket": "lonlon-2f38a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:375927674472:android:c5caca725ae836a9968ddd",
+        "android_client_info": {
+          "package_name": "com.lonlon.lonlon"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrayFFqOZb8tmWnSRD0STkKjsvgmphE0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
